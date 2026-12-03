@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Fahad 👋
 
-<!--
-**fahadcsstart/fahadcsstart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied AI student at **TH Rosenheim** and founder of **Wellen AI**. I build software that solves real problems for real users.
 
-Here are some ideas to get you started:
+- 🚀 Building **[Zettel](https://zettel.wellen-ai.de)**: an invoicing app for tradespeople, on the phone and via WhatsApp
+- 🎓 B.Sc. Applied Artificial Intelligence @ TH Rosenheim (previously Computer Science @ SRH Berlin)
+- 🔍 Looking for a **working student role** at a product company or startup in Munich / Rosenheim
+- 🌱 Currently learning: machine learning and AI applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I work with
+
+`Python` `Flask` `REST APIs` `SQL` `Angular` `JavaScript` `C++` `Git` `Linux`
+
+### Projects
+
+| Project | What it is |
+|---|---|
+| [Zettel](https://github.com/fahadcsstart/zettel) | Live invoicing web app for German tradespeople with WhatsApp integration ([try it](https://zettel.wellen-ai.de)) |
+| Inventory Management Tool | Flask + SQL backend with an Angular dashboard for stock tracking |
+| Network Benchmarking Suite | Automated TCP/UDP throughput, jitter and packet-loss analysis with Python and iperf3 |
+
+### Contact
+
+💼 [LinkedIn](https://www.linkedin.com/in/fahad-azhar-chundekkatte-sageer-312b71382/) · 📧 fahadazharcs@gmail.com
