@@ -9,14 +9,13 @@ Applied AI student at **TH Rosenheim** and founder of **Wellen AI**. I build sof
 
 ### Tech I work with
 
-`Python` `Flask` `REST APIs` `SQL` `Angular` `JavaScript` `C++` `Git` `Linux`
+`Python` `Flask` `REST APIs` `SQL` `JavaScript` `C++` `Git` `Linux`
 
 ### Projects
 
 | Project | What it is |
 |---|---|
 | [Zettel](https://github.com/fahadcsstart/zettel) | Live invoicing web app for German tradespeople with WhatsApp integration ([try it](https://zettel.wellen-ai.de)) |
-| Inventory Management Tool | Flask + SQL backend with an Angular dashboard for stock tracking |
 | Network Benchmarking Suite | Automated TCP/UDP throughput, jitter and packet-loss analysis with Python and iperf3 |
 
 ### Contact
